@@ -64,6 +64,10 @@
     "telescope.nvim": {
       "rev": "cfb85dcf7f822b79224e9e6aef9e8c794211b20b",
       "src": "https://github.com/nvim-telescope/telescope.nvim"
+    },
+    "uiua": {
+      "rev": "5071e4a22fd2952617ae995cd3fab737c77753ae",
+      "src": "https://github.com/Apeiros-46B/uiua.vim"
     }
   }
 }
